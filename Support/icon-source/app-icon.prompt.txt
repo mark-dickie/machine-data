@@ -1,0 +1,3 @@
+macOS app icon on a transparent background: one rounded square tile with large smooth corners, filling most of the canvas with an even margin all round, coloured very light warm grey to white with a soft vertical shade. Centred on the tile, a single bold line chart: one thick rounded blue line (#257DE0) that runs from the left edge of the tile to the right, low at first, then climbing in three or four irregular steps to a peak, with a pale translucent blue wash filling the area beneath the line down to the bottom of the tile. Flat, precise, geometric. No text, no letters, no numbers, no axes, no grid, nothing else.
+
+Made with: kiln image -m vector --aspect 1:1 (1 December 2026). AppIcon.icns is this drawing rendered at each icon size, unchanged.
